@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <title>Sign up Page</title>
+
+<style>
+
+    :root{
+        --BullDogs: #ff2b6b;
+        --Hornets: #3db85b;
+        --Tigers: #ffdf6d;
+        --Bears: #5289ff;
+    }
+
+    body{
+        margin-top: 100px;
+        background-image: linear-gradient(#ff749e, #ffeca8,#7ae395, #7aa4ff);
+        background-repeat:no-repeat;
+		background-size: cover;
+		background-attachment:fixed;
+        font-family: 'Gill Sans';
+    }
+
+    #SignUp{
+        width:450px;
+		padding: 20px;
+		margin: auto;
+		background-color: rgb(255, 254, 252, 0.8);
+		box-shadow: 2px 3px 10px rgba(0,0,0, 0.8);
+        justify-content: center;
+    }
+
+    #UserInput{
+        width: 350px;
+    }
+
+    #PasswordInput{
+        width: 350px;
+    }
+
+    #SignUpButton{
+        width: 350px;
+        background-image: linear-gradient(to right, #ff2b6b, #ffdf6d,#3db85b, #5289ff);
+    }
+</style>
+</head>
+
+<body>
+<div id="SignUp">
+<center>
+<h1>Sign Up Page</h1>
+<br>
+<h3>Username:</h3>
+<input type="text" id="UserInput" placeholder="Enter username here">
+<br><br>
+<h3>Password:</h3>
+<input type="password" id="PasswordInput" placeholder="Enter username here">
+<br><br>
+<button type="submit" py-click="SignUpInput" class="btn btn-success" id="SignUpButton"><b>MAKE ACCOUNT</b></button>
+<br><br>
+<p id="InputMessage"></p>
+</center>
+</div>
+
+<script type="py" src="main.py"></script>
+
+</body>
+</html>
